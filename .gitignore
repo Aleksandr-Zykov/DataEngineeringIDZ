@@ -1,0 +1,12 @@
+venv/
+
+airflow/airflow.db
+airflow/airflow.db-journal
+airflow/logs/
+
+data/
+
+__pycache__/
+*.pyc
+
+.env
